@@ -36,7 +36,7 @@ curl http://nrc.test:8081
 
 Qui a fait quoi
 - Noah (noahhmlrr) : mise à jour du site HTML, vérification automatique Docker (bonus, workflow GitHub Actions).
-- Monde-platine : Dockerfile et .dockerignore, page contact, renommage du dossier site et de la page d'accueil en index.html.
+- Rodney (Monde-platine) : Dockerfile et .dockerignore, page contact, renommage du dossier site et de la page d'accueil en index.html.
 - Christian (tanierchristian-rgb) : page œuvres, scripts deploy.sh et stats.sh.
 
 Captures
