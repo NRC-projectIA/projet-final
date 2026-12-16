@@ -33,3 +33,18 @@ Vérifier que le site tourne :
 
 bash
 curl http://nrc.test:8081
+
+Qui a fait quoi
+- Noah (noahhmlrr) : mise à jour du site HTML, vérification automatique Docker (bonus, workflow GitHub Actions).
+- Rodney (Monde-platine) : Dockerfile et .dockerignore, page contact, renommage du dossier site et de la page d'accueil en index.html.
+- Christian (tanierchristian-rgb) : page œuvres, scripts deploy.sh et stats.sh.
+
+Captures
+Déploiement réussi avec ./scripts/deploy.sh :
+![Déploiement](captures/deploy.png)
+
+Statistiques avec ./scripts/stats.sh :
+![Statistiques](captures/stats.png)
+
+Site qui répond avec curl http://nrc.test:8081 :
+![Curl](captures/curl.png)
