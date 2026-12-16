@@ -1,0 +1,16 @@
+# Verification automatique : construit l'image Docker a chaque pull request
+name: docker
+
+# Declenche le workflow a chaque pull request
+on:
+  pull_request:
+
+jobs:
+  # Job unique : verifier que le Dockerfile construit bien l'image
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      # Recupere le code de la pull request
+      - uses: actions/checkout@v4
+      # Construit l'image Docker ; si le Dockerfile est casse, le check echoue
+      - run: docker build -t projet-final .
