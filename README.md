@@ -40,4 +40,11 @@ Qui a fait quoi
 - Christian (tanierchristian-rgb) : page œuvres, scripts deploy.sh et stats.sh.
 
 Captures
-À ajouter : ./scripts/deploy.sh qui réussit, ./scripts/stats.sh, et curl http://nrc.test:8081, prises sur le serveur.
+Déploiement réussi avec ./scripts/deploy.sh :
+![Déploiement](captures/deploy.png)
+
+Statistiques avec ./scripts/stats.sh :
+![Statistiques](captures/stats.png)
+
+Site qui répond avec curl http://nrc.test:8081 :
+![Curl](captures/curl.png)
