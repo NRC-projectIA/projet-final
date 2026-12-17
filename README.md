@@ -12,6 +12,8 @@ scripts/deploy.sh : notre script pour déployer le site en une seule commande.
 
 scripts/stats.sh : notre script pour lire les logs et voir la fréquentation.
 
+.github/workflows/docker.yml : vérification automatique qui construit l'image Docker à chaque pull request.
+
 Comment installer et lancer le projet (sur un serveur neuf)
 Voici les étapes pour cloner et lancer le projet :
 
