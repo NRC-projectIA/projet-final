@@ -4,7 +4,7 @@ cd "$(dirname "$0")/.." || exit 1
 # Recuperer les dernieres modifications du depot
 git pull
 # Reconstruire l'image docker
-docker build -t projet-final.
+docker build -t projet-final .
 # Supprimer l ancien conteneur s il existe
 docker rm -f site 2>/dev/null
 # Lancer le nouveau conteneur sur le port 8081
