@@ -1,11 +1,12 @@
 #!/bin/bash
+CONTENEUR=${1:-site}
 # Verifier que le conteneur existe
-if ! docker inspect site > /dev/null 2>&1; then
-    echo "Erreur : le conteneur 'site' n'existe pas"
+if ! docker inspect $CONTENEUR > /dev/null 2>&1; then
+    echo "Erreur : le conteneur '$CONTENEUR' n'existe pas"
     exit 1
 fi
 # Lire le journal du conteneur
-LOG=$(docker logs site 2>/dev/null)
+LOG=$(docker logs $CONTENEUR 2>/dev/null)
 # Vérifier qu'il y a des visites
 if ! echo "$LOG" | grep -q "GET"; then
     echo "Erreur : le conteneur n'a reçu aucune visite"
