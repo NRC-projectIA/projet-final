@@ -1,4 +1,5 @@
 #!/bin/bash
+# Nom du conteneur: argument ou site par défaut
 CONTENEUR=${1:-site}
 # Verifier que le conteneur existe
 if ! docker inspect "$CONTENEUR" > /dev/null 2>&1; then
@@ -13,9 +14,9 @@ if ! echo "$LOG" | grep -q "GET"; then
     exit 1
 fi
 # Nombre de requetes
-echo "Requêtes : $(echo "$LOG" | grep -c 'GET')" | awk '{print $2}'
+echo "Requêtes : $(echo "$LOG" | grep -c 'GET')"
 # Nombre d'erreurs 404
-echo "Erreurs 404 : $(echo "$LOG" | grep -c ' 404 ')" | awk '{print $2}'
+echo "Erreurs 404 : $(echo "$LOG" | grep -c ' 404 ')"
 # IP la plus active
 echo "IP la plus active : $(echo "$LOG" | cut -d' ' -f1 | sort | uniq -c | sort -rn | head -1 | awk '{print $2}')"
 # Page la plus demandée
